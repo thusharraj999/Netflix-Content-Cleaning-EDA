@@ -11,6 +11,7 @@ This project focuses on cleaning and analyzing Netflix's Movies and TV Shows dat
 - NumPy
 - Matplotlib
 - Jupyter Notebook
+- Power BI 
 - VS Code
 
 ## Dataset
@@ -65,6 +66,31 @@ This project focuses on cleaning and analyzing Netflix's Movies and TV Shows dat
 - TV-MA is the most common content rating (3,207 titles).
 - 2018 is the most frequent original release year.
 - The dataset contains Netflix content additions through September 2021.
+
+## Power BI Dashboard
+
+An interactive Netflix Content Analysis dashboard was developed using Microsoft Power BI to explore content distribution, ratings, countries, genres, and yearly content additions.
+
+### Dashboard Preview
+
+![Netflix Power BI Dashboard](./visualizations/netflix_dashboard.png)
+
+### Dashboard Features
+
+- KPI cards for total titles, movies, TV shows, and content percentages.
+- Yearly Netflix content addition trends.
+- Movies vs TV Shows distribution.
+- Top 10 countries by content count.
+- Top 10 genres.
+- Content ratings analysis.
+- Original release year analysis.
+- Interactive filters for Movies and TV Shows.
+
+### Tools Used
+
+- Microsoft Power BI
+- Power Query
+- DAX (Data Analysis Expressions)
 
 ## Conclusion
 
